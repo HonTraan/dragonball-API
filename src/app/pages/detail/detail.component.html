@@ -1,0 +1,21 @@
+<body>
+  @if(!this.detailCharacter) {
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Loading_icon.gif"
+  />
+  }@else {
+  <div class="info">
+    <span>"id":{{ detailCharacter.id }}</span>
+    <span>,"name":"{{ detailCharacter.name }}"</span>
+    <span>,"ki":"{{ detailCharacter.ki }}"</span>
+    <span>,"maxKi":"{{ detailCharacter.maxKi }}"</span>
+    <span>,"ki":"{{ detailCharacter.maxKi }}"</span>
+    <span>,"race":"{{ detailCharacter.race }}"</span>
+    <span>,"gender":"{{ detailCharacter.gender }}"</span>
+    <span>,"description":"{{ detailCharacter.description }}"</span>
+    <span>,"img":"{{ detailCharacter.image }}"</span>
+    <span>,"Affiliation":"{{ detailCharacter.affiliation }}"</span>
+    <span>,"deleteAt":"{{ detailCharacter?.deleteAt ?? "null" }}"</span>
+  </div>
+  }
+</body>

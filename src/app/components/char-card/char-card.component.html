@@ -1,0 +1,21 @@
+<div id="card" [routerLink]="['/detail', item.id]">
+  <div id="img-card">
+    @if(item){
+    <img [src]="item.image" alt="thumnail" />
+    }@else {
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Loading_icon.gif"
+    />
+    }
+  </div>
+  <div id="info">
+    <h1>{{ item.name }}</h1>
+    <span>{{ item.race }}-{{ item.gender }}</span>
+    <h2>Base Ki:</h2>
+    <span>{{ item.ki }}</span>
+    <h2>Total Ki:</h2>
+    <span>{{ item.maxKi }}</span>
+    <h2>Affiliation:</h2>
+    <span>{{ item.affiliation }}</span>
+  </div>
+</div>
